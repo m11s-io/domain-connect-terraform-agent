@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   maintenance:
-    uses: m11s-io/.github/.github/workflows/maintenance.yml@main
+    uses: m11s-io/.github/.github/workflows/maintenance.yml@95f53f67d4fd130efd8627cc9c633ef737364ca2 # main
     with:
       host-ref: main
       live: ${{ github.event_name != 'workflow_dispatch' || !inputs.dry-run }}
